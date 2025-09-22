@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Administração do Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-container">
+        <h1>Acesso de Administrador</h1>
+        <label for="admin-password">Senha:</label>
+        <input type="password" id="admin-password">
+        <button id="login-btn">Entrar</button>
+        <p id="login-message"></p>
+    </div>
+
+    <div id="admin-panel" style="display: none;">
+        <h1>Painel de Controle</h1>
+        
+        <div class="metrics">
+            <div class="card">
+                <h2>Total de Conversas</h2>
+                <p id="total-conversations">...</p>
+            </div>
+            <div class="card">
+                <h2>Total de Mensagens</h2>
+                <p id="total-messages">...</p>
+            </div>
+        </div>
+
+        <div class="recent-conversations">
+            <h2>Últimas 5 Conversas</h2>
+            <ul id="recent-list"></ul>
+        </div>
+
+        <div class="ia-control">
+            <h2>Controle da IA</h2>
+            <label for="system-instruction">Instrução de Sistema:</label>
+            <textarea id="system-instruction"></textarea>
+            <button id="save-instruction-btn">Salvar Nova Instrução</button>
+            <p id="status-message"></p>
+        </div>
+    </div>
+    
+    <script src="admin.js"></script>
+</body>
+</html>
